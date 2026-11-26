@@ -1,7 +1,7 @@
-[1795015212.730][INFO]: Starting ChromeDriver 157.0.8103.78 (4b3d0dabb8250b6f152d2d85d79e7706e309d087-refs/branch-heads/8103@{#1573}) on port 63291
-[1795015212.730][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
-[1795015212.737][INFO]: ChromeDriver was started successfully on port 63291
-[1795015213.257][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND InitSession {
+[1795712064.006][INFO]: Starting ChromeDriver 157.0.8103.78 (4b3d0dabb8250b6f152d2d85d79e7706e309d087-refs/branch-heads/8103@{#1573}) on port 57467
+[1795712064.006][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1795712064.012][INFO]: ChromeDriver was started successfully on port 57467
+[1795712064.510][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND InitSession {
    "capabilities": {
       "alwaysMatch": {
          "browserName": "chrome",
@@ -17,7 +17,7 @@
       } ]
    }
 }
-[1795015213.260][INFO]: Populating Preferences file: {
+[1795712064.513][INFO]: Populating Preferences file: {
    "alternate_error_pages": {
       "enabled": false
    },
@@ -70,7 +70,7 @@
       "enabled": false
    }
 }
-[1795015213.261][INFO]: Populating Local State file: {
+[1795712064.514][INFO]: Populating Local State file: {
    "background_mode": {
       "enabled": false
    },
@@ -80,24 +80,24 @@
       }
    }
 }
-[1795015213.262][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
-[1795015213.262][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
-[1795015213.264][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\ZHANGY~1\AppData\Local\Temp\scoped_dir31368_822759252" data:,
-[1795015214.022][INFO]: resolved localhost to ["::1","127.0.0.1"]
-[1795015214.156][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE InitSession {
+[1795712064.516][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1795712064.516][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1795712064.527][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\ZHANGY~1\AppData\Local\Temp\scoped_dir30296_1915357198" data:,
+[1795712065.703][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1795712065.810][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE InitSession {
    "capabilities": {
       "acceptInsecureCerts": false,
       "browserName": "chrome",
-      "browserVersion": "157.0.8103.78",
+      "browserVersion": "157.0.8103.79",
       "chrome": {
          "chromedriverVersion": "157.0.8103.78 (4b3d0dabb8250b6f152d2d85d79e7706e309d087-refs/branch-heads/8103@{#1573})",
-         "userDataDir": "C:\\Users\\ZHANGY~1\\AppData\\Local\\Temp\\scoped_dir31368_822759252"
+         "userDataDir": "C:\\Users\\ZHANGY~1\\AppData\\Local\\Temp\\scoped_dir30296_1915357198"
       },
       "fedcm:accounts": true,
       "goog:chromeOptions": {
-         "debuggerAddress": "localhost:63303"
+         "debuggerAddress": "localhost:64740"
       },
-      "goog:processID": 26828,
+      "goog:processID": 38876,
       "networkConnectionEnabled": false,
       "pageLoadStrategy": "normal",
       "platformName": "windows",
@@ -117,135 +117,86 @@
       "webauthn:extension:largeBlob": true,
       "~~~": "..."
    },
-   "sessionId": "31efc1b43bbf0eeed940ec946a07de73"
+   "sessionId": "b0ecfe0b28ec5d141f045cb0e9a3f343"
 }
-[1795015214.158][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND Navigate {
+[1795712065.814][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND Navigate {
    "url": "https://www.baidu.com"
 }
-[1795015214.158][INFO]: Waiting for pending navigations...
-[1795015214.159][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.361][INFO]: Waiting for pending navigations...
-[1795015214.851][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.851][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE Navigate
-[1795015214.854][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND FindElement {
+[1795712065.814][INFO]: Waiting for pending navigations...
+[1795712065.815][INFO]: Done waiting for pending navigations. Status: ok
+[1795712065.941][INFO]: Waiting for pending navigations...
+[1795712067.077][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.077][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE Navigate
+[1795712067.078][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND FindElement {
    "using": "css selector",
    "value": "[id=\"kw\"]"
 }
-[1795015214.854][INFO]: Waiting for pending navigations...
-[1795015214.855][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.860][INFO]: Waiting for pending navigations...
-[1795015214.935][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.935][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE FindElement {
-   "element-6066-11e4-a52e-4f735466cecf": "f.EEDF169BBA93678C98CB8104602C40CD.d.965C1827BA6143AD9A9FBD0C95534056.e.4"
+[1795712067.078][INFO]: Waiting for pending navigations...
+[1795712067.079][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.096][INFO]: Waiting for pending navigations...
+[1795712067.098][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.098][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1DE6E32C8B5C21E6FFF5826D47679499.d.A453065CB65B5C8ABFBB198D45E00C52.e.3"
 }
-[1795015214.938][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND ExecuteScript {
+[1795712067.104][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND ExecuteScript {
    "args": [ {
-      "element-6066-11e4-a52e-4f735466cecf": "f.EEDF169BBA93678C98CB8104602C40CD.d.965C1827BA6143AD9A9FBD0C95534056.e.4"
+      "element-6066-11e4-a52e-4f735466cecf": "f.1DE6E32C8B5C21E6FFF5826D47679499.d.A453065CB65B5C8ABFBB198D45E00C52.e.3"
    }, "hello word" ],
    "script": "\n        const el = arguments[0];\n        el.value = arguments[1];\n        el.dispatchEvent(new Event('input', { bubbles: true }));\n        el.dispatchEvent(new Event('change', { bubbles: true }));\n        "
 }
-[1795015214.938][INFO]: Waiting for pending navigations...
-[1795015214.946][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.959][INFO]: Waiting for pending navigations...
-[1795015214.967][INFO]: Done waiting for pending navigations. Status: ok
-[1795015214.967][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE ExecuteScript null
-[1795015214.969][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND ExecuteScript {
+[1795712067.104][INFO]: Waiting for pending navigations...
+[1795712067.351][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.387][INFO]: Waiting for pending navigations...
+[1795712067.388][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.388][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE ExecuteScript null
+[1795712067.390][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND ExecuteScript {
    "args": [ {
-      "element-6066-11e4-a52e-4f735466cecf": "f.EEDF169BBA93678C98CB8104602C40CD.d.965C1827BA6143AD9A9FBD0C95534056.e.4"
+      "element-6066-11e4-a52e-4f735466cecf": "f.1DE6E32C8B5C21E6FFF5826D47679499.d.A453065CB65B5C8ABFBB198D45E00C52.e.3"
    } ],
    "script": "arguments[0].form.submit();"
 }
-[1795015214.969][INFO]: Waiting for pending navigations...
-[1795015215.132][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.140][INFO]: Waiting for pending navigations...
-[1795015215.289][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.289][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE ExecuteScript null
-[1795015215.290][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712067.390][INFO]: Waiting for pending navigations...
+[1795712067.394][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.599][INFO]: Waiting for pending navigations...
+[1795712067.732][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.732][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE ExecuteScript null
+[1795712067.733][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015215.290][INFO]: Waiting for pending navigations...
-[1795015215.291][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.293][INFO]: Waiting for pending navigations...
-[1795015215.293][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.293][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015215.799][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712067.733][INFO]: Waiting for pending navigations...
+[1795712067.734][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.740][INFO]: Waiting for pending navigations...
+[1795712067.741][INFO]: Done waiting for pending navigations. Status: ok
+[1795712067.741][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle "百度安全验证"
+[1795712068.257][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015215.799][INFO]: Waiting for pending navigations...
-[1795015215.800][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.802][INFO]: Waiting for pending navigations...
-[1795015215.802][INFO]: Done waiting for pending navigations. Status: ok
-[1795015215.802][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015216.314][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712068.257][INFO]: Waiting for pending navigations...
+[1795712068.257][INFO]: Done waiting for pending navigations. Status: ok
+[1795712068.260][INFO]: Waiting for pending navigations...
+[1795712068.260][INFO]: Done waiting for pending navigations. Status: ok
+[1795712068.260][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle "百度安全验证"
+[1795712068.770][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015216.314][INFO]: Waiting for pending navigations...
-[1795015216.314][INFO]: Done waiting for pending navigations. Status: ok
-[1795015216.316][INFO]: Waiting for pending navigations...
-[1795015216.316][INFO]: Done waiting for pending navigations. Status: ok
-[1795015216.316][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015216.825][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712068.770][INFO]: Waiting for pending navigations...
+[1795712068.771][INFO]: Done waiting for pending navigations. Status: ok
+[1795712068.772][INFO]: Waiting for pending navigations...
+[1795712068.772][INFO]: Done waiting for pending navigations. Status: ok
+[1795712068.772][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle "百度安全验证"
+[1795712069.286][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015216.825][INFO]: Waiting for pending navigations...
-[1795015216.825][INFO]: Done waiting for pending navigations. Status: ok
-[1795015216.826][INFO]: Waiting for pending navigations...
-[1795015216.827][INFO]: Done waiting for pending navigations. Status: ok
-[1795015216.827][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015217.338][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712069.286][INFO]: Waiting for pending navigations...
+[1795712069.287][INFO]: Done waiting for pending navigations. Status: ok
+[1795712069.289][INFO]: Waiting for pending navigations...
+[1795712069.289][INFO]: Done waiting for pending navigations. Status: ok
+[1795712069.289][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle "百度安全验证"
+[1795712069.802][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015217.339][INFO]: Waiting for pending navigations...
-[1795015217.341][INFO]: Done waiting for pending navigations. Status: ok
-[1795015217.342][INFO]: Waiting for pending navigations...
-[1795015217.343][INFO]: Done waiting for pending navigations. Status: ok
-[1795015217.344][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015217.853][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
+[1795712069.802][INFO]: Waiting for pending navigations...
+[1795712069.803][INFO]: Done waiting for pending navigations. Status: ok
+[1795712069.805][INFO]: Waiting for pending navigations...
+[1795712069.806][INFO]: Done waiting for pending navigations. Status: ok
+[1795712069.806][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle "百度安全验证"
+[1795712070.316][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] COMMAND GetTitle {
 }
-[1795015217.853][INFO]: Waiting for pending navigations...
-[1795015217.854][INFO]: Done waiting for pending navigations. Status: ok
-[1795015217.855][INFO]: Waiting for pending navigations...
-[1795015217.855][INFO]: Done waiting for pending navigations. Status: ok
-[1795015217.855][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015218.368][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015218.368][INFO]: Waiting for pending navigations...
-[1795015218.369][INFO]: Done waiting for pending navigations. Status: ok
-[1795015218.371][INFO]: Waiting for pending navigations...
-[1795015218.372][INFO]: Done waiting for pending navigations. Status: ok
-[1795015218.372][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015218.883][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015218.883][INFO]: Waiting for pending navigations...
-[1795015218.885][INFO]: Done waiting for pending navigations. Status: ok
-[1795015218.887][INFO]: Waiting for pending navigations...
-[1795015218.887][INFO]: Done waiting for pending navigations. Status: ok
-[1795015218.887][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015219.394][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015219.395][INFO]: Waiting for pending navigations...
-[1795015219.396][INFO]: Done waiting for pending navigations. Status: ok
-[1795015219.398][INFO]: Waiting for pending navigations...
-[1795015219.399][INFO]: Done waiting for pending navigations. Status: ok
-[1795015219.399][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015219.911][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015219.911][INFO]: Waiting for pending navigations...
-[1795015219.912][INFO]: Done waiting for pending navigations. Status: ok
-[1795015219.914][INFO]: Waiting for pending navigations...
-[1795015219.914][INFO]: Done waiting for pending navigations. Status: ok
-[1795015219.914][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015220.425][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015220.425][INFO]: Waiting for pending navigations...
-[1795015220.426][INFO]: Done waiting for pending navigations. Status: ok
-[1795015220.427][INFO]: Waiting for pending navigations...
-[1795015220.427][INFO]: Done waiting for pending navigations. Status: ok
-[1795015220.427][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015220.936][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015220.936][INFO]: Waiting for pending navigations...
-[1795015220.937][INFO]: Done waiting for pending navigations. Status: ok
-[1795015220.938][INFO]: Waiting for pending navigations...
-[1795015220.939][INFO]: Done waiting for pending navigations. Status: ok
-[1795015220.939][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle "百度安全验证"
-[1795015221.452][INFO]: [31efc1b43bbf0eeed940ec946a07de73] COMMAND GetTitle {
-}
-[1795015221.493][INFO]: [31efc1b43bbf0eeed940ec946a07de73] RESPONSE GetTitle ERROR invalid session id: session deleted as the browser has closed the connection
+[1795712070.348][INFO]: [b0ecfe0b28ec5d141f045cb0e9a3f343] RESPONSE GetTitle ERROR invalid session id: session deleted as the browser has closed the connection
 from disconnected: not connected to DevTools
-  (Session info: chrome=157.0.8103.78)
+  (Session info: chrome=157.0.8103.79)

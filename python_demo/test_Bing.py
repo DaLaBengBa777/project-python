@@ -24,5 +24,7 @@ def test_bing_search(selenium):
     print(f"当前网页标题是: {selenium.title}")
     
     assert "hello world" in selenium.title
+
+    #pytest test_Bing.py --driver edge --html=report.html
     
     
